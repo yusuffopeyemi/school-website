@@ -1,0 +1,354 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.head{
+    position: absolute;margin-left: 50px;
+    align-items: center;
+    padding:20px;
+    font-family: arial;
+    text-decoration: none;
+}
+
+#men{
+    display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px; 
+    
+}
+#dele{
+     display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+}
+.menu-div  {
+background: linear-gradient(to left,rgba(69, 48, 10, 0.934),rgba(20, 67, 2, 0.539));
+    position: absolute;
+    text-align: center;
+    display: none;
+    color: white;
+    font-family: arial;
+    margin-top:10px;
+    border-radius: 20px;
+    width: 250px;
+    height: 50%;
+    top: 50px;
+    right: 10px;
+    z-index: 10;
+
+}
+.menu-div  ul{
+     display: block; line-height:50px;padding: 10px; margin-left: 60px; list-style: none;
+}
+
+.menu-div li:hover  {
+    cursor: pointer;
+background-color: #05b10b ;
+transition: 1ms;
+border-radius: 20px;
+}
+
+span{
+  font-weight: lighter;
+  font-size: 0.8em;
+}
+.head{
+  display: flex;
+  z-index: 1000;
+  color: white;
+}
+.head div{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.head div img{
+width: 100px;
+height: 100px;
+border-radius: 100%;
+}
+ul{
+    display: flex;
+  align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline 2px;
+    color: white;   
+}
+li{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+ul button{
+      height: 60px;
+    width: 180px;
+ background-color: rgba(34, 139, 34, 0.152);
+    color: white;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+ul button:hover{
+    background-color: white;
+    color:green ;
+    transition: 1s;
+    border: 2px solid rgba(34, 139, 34, 0.705)  ;
+}
+
+.section-1{
+   background: linear-gradient( to right, rgba(0, 0, 255, 0.415),rgba(0, 128, 0, 0.365)) ,url(Nominate\ a\ teacher\ \(1\).jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100lvh;
+}
+.section-1 h1{
+    color: white;
+    text-align: center;
+    font-size:7em;
+    padding: 200px;
+    font-family: arial;
+        animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+
+}
+.section-2{
+    background-image: url();
+    text-align: center;
+    padding: 50px;
+    font-family: arial;
+}
+.section-2 {
+    font-family: arial;
+    text-align: center;
+    background-color: green;
+    color: white;
+}
+.section-2 h2{
+    font-size: 3em;
+    margin-bottom: 50px;
+}
+.section-2 p{
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+#nextBtn:active{
+background-color: rgb(130, 187, 130);
+}
+#prevBtn:active{
+  background-color: rgb(130, 187, 130);
+}
+.section-2 div{
+justify-content: center;
+}
+#slider{
+  display: flex;
+  gap: 30px;
+  flex-direction: row;
+  transition: transform 0.5s ease-in-out; 
+}
+.section-2 img{
+  border-radius: 20px;
+}
+.section-2 main img{
+  display: flex;
+height: 300px;
+width: 300px;
+margin-top: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+}
+
+
+.school-footer {
+  background: #090779;
+  color: #ffffff;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* BRAND */
+.footer-brand {
+  max-width: 220px;
+  display: flex;
+  gap: 10px;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  color: #1f3b73;
+  border-radius: 50%;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.footer-brand h3 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.footer-brand span {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.footer-brand img{
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+}
+.powered {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  margin-left: 50px;
+  flex-wrap: wrap;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  font-size: 20px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.footer-col li:hover {
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-btn {
+  padding: 12px 18px;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.footer-btn.outline {
+  background: #ffffff;
+  color: #1f3b73;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+      #men{
+     display: block;
+     margin-left: 100px;
+}
+#men:active{
+  background-color: black;
+  border-radius: 100%;
+}
+#dele{
+    margin-top: 15px;
+    margin-left: 100px;
+}
+#dele:active{
+  background-color: black;
+  border-radius: 100%;
+}
+.menu-div  {
+    margin-top: 70px;
+   margin-right: 10px;
+   height: 50%;
+width: 100%;
+}
+ul{
+  display: none;
+}
+ul button{
+
+width: 150px;
+text-align: center;
+}
+ul{
+  display: none;
+}
+  .head{
+    padding: 10px;
+    margin-left: 10px;
+  }
+  .head div{
+    padding: 5px;
+  }
+  .head div img{
+    width: 70px;
+    height: 70px;
+  }
+  .head div h2{
+    font-size: 15px;
+  }
+.section-1{
+  height: 100vh;
+}
+.section-1 h1{
+  font-size: 2rem;
+  padding: 100px;
+  padding-top: 150px;
+}
+#slider{
+  display: inline;
+}
+  .list{
+  display: inline;
+}
+}

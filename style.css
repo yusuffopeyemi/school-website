@@ -1,0 +1,570 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.section-one{ 
+
+   background: linear-gradient( to right, rgba(255, 166, 0, 0.678),rgba(0, 128, 0, 0.653)),url(Mixité\ sociale\ à\ l’école\ _\ les\ établissements\ privés\ signent\ un\ protocole\ avec\ le\ ministère\ \(1\).jpeg); 
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: contain; 
+height: 100vh;
+box-sizing: border-box;
+}
+.section-one h1{
+    text-align: center;
+    color: white;
+    font-family: arial;
+    font-size: 7em;
+    padding: 300px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+
+}
+.head{
+  display: flex;
+  color: white;
+  padding: 50px;
+  z-index: 1000;
+}
+
+span{
+  font-weight: lighter;
+  font-size: 0.8em;
+}
+.head div{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.head div img{
+width: 100px;
+height: 100px;
+border-radius: 100%;
+}
+
+#men{
+    display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px; 
+    
+}
+#dele{
+     display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+}
+.menu-div  {
+background: linear-gradient(to left,rgba(69, 48, 10, 0.934),rgba(20, 67, 2, 0.539));
+    position: absolute;
+    text-align: center;
+    display: none;
+    color: white;
+    font-family: arial;
+    margin-top:10px;
+    border-radius: 20px;
+    width: 250px;
+    height: 50%;
+    top: 50px;
+    right: 10px;
+    z-index: 10;
+
+}
+.menu-div  ul{
+     display: block; line-height:50px;padding: 10px; margin-left: 60px; list-style: none;
+}
+
+.menu-div li:hover  {
+    cursor: pointer;
+background-color: #05b10b ;
+transition: 1ms;
+border-radius: 20px;
+}
+.sub-sect-1{
+    display: flex;
+   
+    font-family: arial;
+    margin-top: 50px;
+}
+.sub-sect-1 h2{
+    font-size: 3em;
+    margin-left: 20px;
+}
+.sub-sect-1 p{
+    font-size: 1.8em;
+    color: black;
+    margin-right: 50px;
+    width: 100%;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+.sub-sect-2{
+    background-color:rgb(47, 162, 47) ;
+    font-family: arial;
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+  border-radius: opx 50px opx opx;
+  padding: 50px;
+  height: 400px;
+}
+.sub-sect-2 h1{
+    font-size: 2.5em;
+      opacity:0;
+translate: -50%;
+transition:2s ease;       
+}
+.sub-sect-2 h1.show{
+    opacity: 1;
+  translate: 0;
+}
+.sub-sect-2 p{
+    font-size: 1.5em;
+     
+}
+.head{
+    position: absolute;margin-left: 50px;
+    align-items: center;
+    font-family: arial;
+}
+ul{
+    display: flex;
+  align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline 2px;
+    color: white;   
+}
+li{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+ul button{
+      height: 60px;
+    width: 180px;
+ background-color: rgba(34, 139, 34, 0.5);
+    color: white;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px; 
+}
+
+ul button:hover{
+    background-color: white;
+    color:rgba(28, 150, 38, 0.8) ;
+    transition: 1s;
+    border: 2px solid rgba(21, 160, 21, 0.83);
+}
+
+/* section 3 */
+.section-3{
+    background-color: rgb(31, 31, 125);
+    color: white;
+    font-family: arial;
+   
+}
+.section-3 h2{
+font-size: 3em;
+text-align: center;
+padding-top: 20px;
+}
+.section-3 div{
+    display: flex;
+    margin-left: 30px;
+padding-top: 50px;
+
+}
+
+.section-3 div img{
+    width: 300px;
+    gap: 30px;
+    height: 300px;
+    border-radius: 100%;
+                      scale:0;
+translate: -50%;
+transition:2s ease;
+}
+
+.section-3 div img.show{
+  scale: 1;
+  translate: 0;
+}
+.section-3 div h5{
+    width: 80%;
+    margin-bottom: 50px;
+}
+.section-3 div h4{
+  margin-top: 30px;
+}
+
+
+
+/* section four */
+
+.section-four h1 {
+color: rgb(7, 7, 71);
+font-family: arial;
+font-size: 3em;
+margin-top: 20px;
+margin-bottom: 20px;
+text-align: center;
+}
+.section-four h3{
+    font-family: arial;
+    margin-left: 350px;
+    width: 700px;
+  
+}
+.section-five{
+    background-color: forestgreen;
+    border-radius: 0px 0px 100px 100px;
+    font-family: arial;
+    height:600px;
+}
+.sect-5{
+    background: linear-gradient(rgba(40, 40, 174, 0.426)),url(help.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 200px;
+
+
+}
+
+.section-five h1,p{
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 400px;
+    color: white;
+}
+
+
+.section-five button{
+    height: 60px;
+    width: 200px;
+    margin-left: 500px;
+    background-color:forestgreen;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-top: 50px;
+}
+
+.section-6{
+    display: flex;
+    justify-content: space-around;
+    font-family: arial;
+    padding: 100px;
+}
+.section-6 h2{
+    font-size: 3.5em;
+}
+.section-6 h5{
+    font-size: 1em;
+}
+
+.section-6 img{
+    height: 400px;
+    border-radius: 50px 0px 50px 0px;
+         scale:0;
+translate: 50%;
+transition:2s ease; 
+}
+.section-6 img.show{
+      scale: 1;
+    translate: 0;
+}
+.section-7{
+    position: relative;
+    font-family: arial;
+    height: 100vh;
+    background: linear-gradient( rgba(0, 0, 255, 0.424),rgba(0, 128, 0, 0.433)),
+    url(woman.jpeg) center/cover no-repeat ;
+    color: white;
+    border-radius: 0px 150px 0px 150px ;
+}
+.sect-7{
+    position: relative;
+    z-index: 2;
+    padding: 100px;
+}
+.curve{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+}
+
+.sect-7 h1{
+    font-size: 3em;
+    text-align: center;
+}
+.sect-7 h5{
+    font-size: 1.5em;
+    text-align: center;
+
+}
+
+.section-7 button{
+     height: 60px;
+    width: 250px;
+    margin-top:100%;
+    margin-left: 500px;
+  background: linear-gradient( rgba(0, 0, 255, 0.424),rgba(0, 128, 0, 0.433)),
+    url(woman.jpeg) center/cover no-repeat ;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-top: 50px;
+}
+
+.school-footer {
+  background: #090779;
+  color: #ffffff;
+  margin-top: 20px;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* BRAND */
+.footer-brand {
+  display: flex;
+  gap: 10px;
+  max-width: 220px;
+}
+
+
+
+.footer-brand h3 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.footer-brand img{
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+}
+.footer-brand span {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.powered {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  gap: 50px;
+  margin-left: 20px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  font-size: 20px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.footer-col li:hover {
+  text-decoration: underline;
+}
+
+
+/* BUTTONS */
+.footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-btn {
+  padding: 12px 18px;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.footer-btn.outline {
+  background: #ffffff;
+  color: #1f3b73;
+}
+
+/* RESPONSIVE */
+@media (max-width: 425px) {
+
+  
+#men{
+     display: block;
+     margin-left: 80px;
+ 
+}
+#dele{
+    margin-top: 15px;
+    margin-left: 80px;
+    
+}
+.menu-div  {
+    margin-top: 70px;
+    height: 50%;
+    width: 100%;
+
+}
+ul{
+  display: none;
+}
+ul button{
+
+width: 150px;
+text-align: center;
+}
+  .head{
+    padding: 10px;
+    margin-left: 50px;
+  }
+ 
+  .head div img{
+    width: 70px;
+    height: 70px;
+  }
+  .head div h2{
+    font-size: 15px;
+  }
+.section-one{
+  height: 100vh;
+}
+.section-one h1{
+  font-size: 2rem;
+  padding: 100px;
+  padding-top: 150px;
+}
+/* section 2 */
+.sub-sect-1{
+  display: inline;
+}
+.sub-sect-1 p{
+  text-align: center;
+  margin-left:0px;
+}
+.sub-sect-1 h2{
+  text-align: center;
+  padding: 20px;
+}
+.section-two{
+  padding: 20px;
+}
+.sub-sect-2 h1{
+  font-size: 2em;
+}
+.sub-sect-2 p{
+  margin-left: 5px
+}
+.sub-sect-2 {
+  height: 100%;
+}
+.section-3{
+  height: 100%;
+}
+.section-3 div{
+  display: inline;
+}
+  .section-3 div main {
+    margin-left: 50px;
+    padding-bottom: 10px;
+  }
+  .section-four h3{
+    margin-left: 2px;
+    width: 100%;
+  }
+  .section-five h1,p{
+    margin-left: 0px;
+    width: 100%;
+  }
+  .section-five p{
+    margin-left:  0px;
+    width: 100%;
+  }
+  .section-five{
+    height: 100%;
+  }
+  .section-five button{
+    margin-left: 100px;
+    margin-bottom: 20px;
+  }
+  .section-6{
+    display: inline;
+    justify-content: center;
+    padding: 15px;
+  }
+  .section-6 img{
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 20px;
+    height: 100%;
+  }
+  .section-6 h2{
+    text-align: center;
+  }
+  .section-6 h5{
+    width: 100%;
+  }
+  .section-7 {
+    height: 100%;
+  }
+  .sect-7 h5{
+    margin-top: 20px;
+  }
+  .section-7 button{
+    margin-left: 100px;
+    margin-bottom: 20px;
+  }
+  .list{
+  display: inline;
+}
+}

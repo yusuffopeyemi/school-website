@@ -1,0 +1,717 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.head{
+    position: absolute;
+    z-index: 1000;
+    margin-left: 50px;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+    font-family: arial;
+}
+ul{
+    display: flex;
+  align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+#men{
+    display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px; 
+    
+}
+#dele{
+     display: none;
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+}
+.menu-div  {
+background: linear-gradient(to left,rgba(69, 48, 10, 0.934),rgba(20, 67, 2, 0.539));
+    position: absolute;
+    text-align: center;
+    display: none;
+    color: white;
+    font-family: arial;
+    margin-top:10px;
+    border-radius: 20px;
+    width: 250px;
+    height: 50%;
+    top: 50px;
+    right: 10px;
+    z-index: 10;
+
+}
+.menu-div  ul{
+     display: block; line-height:50px;padding: 10px; margin-left: 60px; list-style: none;
+}
+
+.menu-div li:hover  {
+    cursor: pointer;
+background-color: #05b10b ;
+transition: 1ms;
+border-radius: 20px;
+}
+
+a{
+    
+text-decoration: none;
+}
+a:hover{
+    text-decoration: underline 2px;
+    color: white;   
+}
+li{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+body{
+  background-color: black;
+}
+.head{
+  display: flex;
+  color: white;
+}
+ h2 span{
+  font-weight: lighter;
+ font-size: 20px;
+}
+.head div{
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 20px; 
+}
+.head div img{
+width: 100px;
+align-items: center;
+height: 100px;
+border-radius: 100%;
+}
+.head div h2 {
+   color: white;
+   font-size: 20px;
+}
+ul button{
+      height: 60px;
+    width: 180px;
+ background-color: rgba(34, 139, 34, 0.349);
+    color: white;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+ul button:hover{
+    background-color: white;
+    color:green ;
+    transition: 1s;
+    border: 2px solid rgba(34, 139, 34, 0.705)  ;
+}
+
+.section-one{
+   background: linear-gradient( to right, rgba(255, 166, 0, 0.678),rgba(0, 128, 0, 0.653)),url(ooo.jpeg); 
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;height: 100vh;
+box-sizing: border-box;
+}
+
+
+.section-one h1{
+    text-align: center;
+    color: white;
+    font-family: arial;
+    font-size: 7em;
+    padding: 200px;
+ animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+
+}
+
+.section-2{
+    background-color: rgb(12, 12, 130);
+    color: white;
+    padding: 20px;
+    font-family: arial;
+}
+.section-2 h3{
+text-align: center;
+font-size: 1.8em;
+text-decoration: underline;
+ animation-name: sub;
+    animation-duration: 3s;
+ position: relative;
+    animation-fill-mode: forwards;
+
+}
+@keyframes sub{
+    0%{
+        top:-1000px;
+    }
+    100%{
+        top: 0;
+    }
+}
+
+span{
+    font-size: 2em;
+}
+
+.section-2 h5{
+    text-align: center;
+    font-size: 1.5em;
+        font-size: 1.5em;
+         opacity:  1;
+translate: -50%;
+transition:2s ease;
+
+}
+.section-2 h5.show{
+    opacity: 1;
+    translate: 0;
+}
+.section-2 h2{
+    text-align: center;
+    color: white;
+    font-size: 1.5em;
+         opacity:  1;
+translate: -50%;
+transition:2s ease; 
+}
+.section-2 h2.show{
+   opacity: 1;
+    translate: 0;
+}
+.section-2 p{
+    font-size: 1.2em;
+    color: white;
+}
+.section-3{
+    font-family: arial;
+    padding: 30px;
+    justify-content: center;
+    color: white;
+    background-color: rgba(44, 172, 44, 0.856);
+}
+.section-3 h1{
+    font-size: 2.5em;
+}
+.section-3 p{
+    font-size: 1.5em;
+}
+.section-3 span{
+    font-size: 1em;
+}
+.section-3 button{
+       height: 60px;
+    width: 250px;
+ background-color: rgba(34, 139, 34, 0.5);
+    color: white;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-left: 500px;
+}
+.section-4{
+    display: flex;
+    font-family: arial;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient( to right, rgba(0, 0, 255, 0.338),rgba(0, 128, 0, 0.486),rgba(0, 255, 255, 0.511));
+    color: white;
+    height: 600px;
+}
+
+.section-4 p{
+    width: 500px;
+    font-size: 1.2em;
+}
+
+.section-4 h1{
+    width: 500px;
+    font-size: 3em;
+}
+.section-4 button{
+        height: 60px;
+    width: 250px;
+  background: linear-gradient( to right, rgba(0, 0, 255, 0.338),rgba(0, 128, 0, 0.486),rgba(0, 255, 255, 0.511));
+    color: white;
+    margin-top: 20px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px; 
+}
+.section-5{
+   font-family: arial;
+   padding: 50px;
+   background-color: rgb(59, 160, 59);
+   color: white;
+   
+}
+.section-5 main{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 80px;
+}
+.section-5 main h2{
+    font-size: 3em;
+}
+.section-5 p{
+    width:500px;
+    font-size: 1.5em;
+         scale:0;
+translate: -50%;
+transition:2s ease;  
+}
+.section-5 p.show{
+      scale: 1;
+    translate: 0;
+}
+.section-5 main button{
+      height: 60px;
+    width: 250px;
+  background: linear-gradient( to right, rgba(0, 0, 255, 0.338),rgba(0, 128, 0, 0.486),rgba(0, 255, 255, 0.511));
+    color: white;
+    color: white;
+    margin-top: 30px;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+.section-5 main img{
+    width: 400px;
+    height:400px ;
+    border-radius: 100px 0px 100px 0px;
+          scale:0;
+translate: -50%;
+transition:2s ease;
+}
+
+.section-5 main img.show{
+   scale: 1;
+    translate: 0;
+}
+.section-6{
+    background-color: rgb(6, 6, 142);
+    color: white;
+    font-family: arial;
+    padding: 50px;
+}
+.section-6 h1{
+    font-size: 2.5em;
+    text-align: center;
+}
+.section-6 p{
+    font-size: 1.5em;
+    text-align: center;
+    margin-top: 30px;
+}
+.section-6 button{
+     height: 60px;
+    width: 250px;
+  background-color: rgb(6, 6, 142);
+    color: white;
+    margin-left: 450px;
+    color: white;
+    margin-top: 30px;
+    border: 1px solid white;
+    border-radius: 50px; 
+}
+.section-7{
+   background-image: url(IMG_4689.JPG);
+   font-family: arial;
+   padding: 50px ;
+}
+.section-7 h2{
+text-align: center;
+color: rgb(4, 4, 123);
+font-size: 3em;
+}
+.section-7 h3{
+    text-align: center;
+    font-size: 1.5em;
+}
+.section-7 p{
+    text-align: center;
+   font-size: 1.5em;
+}
+
+* {
+    box-sizing: border-box;
+}
+.section-8{
+    background-color: rgb(16, 16, 82);
+    height: 700px;
+    color: white;
+    padding: 20px;
+}
+.section-8 h1{
+    text-align: center;
+}
+.section-8 p{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #e6f2ef;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    height: 550px;
+    color: white;
+    margin: auto;
+    background: linear-gradient(to right, rgba(0, 0, 255, 0.47),rgba(0, 128, 0, 0.494),rgba(0, 255, 255, 0.519));
+    padding: 25px;
+    border-radius: 6px;
+}
+#age{
+  margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #19d823;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #110a8f;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #23aa14;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6e5bb7;
+}
+.section-9{
+    background: linear-gradient(rgba(0, 0, 255, 0.352),rgba(0, 128, 0, 0.311)),url(help.jpeg);
+    background-position: center;
+    padding: 30px;
+    margin: 30px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70lvh;
+    color: white;
+}
+.section-9 h1{
+    text-align: center;
+    font-size: 2.5em;
+}
+.section-9 p{
+    font-size: 2em;
+    text-align: center;
+}
+.section-9 button{
+    height: 60px;
+    width: 300px;
+  background: linear-gradient(rgba(0, 0, 255, 0.352),rgba(0, 128, 0, 0.311)),url(help.jpeg);
+    color: white;
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 450px;
+    color: white;
+    margin-top: 30px;
+    border: 1px solid white;
+    border-radius: 50px; 
+}
+
+
+.school-footer {
+  background: #090779;
+  color: #ffffff;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* BRAND */
+.footer-brand {
+display: flex;
+gap: 10px;
+  max-width: 220px;
+}
+
+.footer-brand img{
+  width: 100px;
+  height: 100px;
+border-radius: 100%;
+}
+.logo-circle {
+width: 50px;
+height: 50px;
+}
+
+.footer-brand h3 {
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.footer-brand span {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.powered {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  gap: 40px;
+  margin-left: 20px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.footer-col h4 {
+  margin-bottom: 10px;
+  font-size:30px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-col li {
+  font-size: 20px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.footer-col li:hover {
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-btn {
+  padding: 12px 18px;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 25px;
+  font-size: 13px;
+}
+
+.footer-btn.outline {
+  background: #ffffff;
+  color: #1f3b73;
+}
+
+/* RESPONSIVE */
+@media (max-width: 425px) {
+  .head{
+    padding: 10px;
+    margin-left: 10px;
+  }
+  .head div{
+    padding: 5px;
+  }
+  .head div img{
+    width: 70px;
+    height: 70px;
+  }
+  .head div h2{
+    font-size: 15px;
+  }
+
+#men{
+     display: block;
+     margin-left: 25px;
+}
+#men:active{
+  background-color: black;
+  border-radius: 100%;
+}
+#dele{
+    margin-top: 15px;
+    margin-left: 25px;
+}
+#dele:hover{
+   background-color: red;
+    color:green ;
+    transition: 1s;
+    border: 2px solid rgba(34, 139, 34, 0.705)
+ 
+}
+.menu-div  {
+    margin-top: 70px;
+   margin-right: 10px;
+   height: 50%;
+width: 100%;
+}
+ul{
+  display: none;
+}
+ul button{
+
+width: 150px;
+text-align: center;
+}
+
+  ul{
+    display: none;
+  }
+.section-one{
+  height: 100vh;
+}
+.section-one h1{
+  font-size: 3rem;
+  padding: 100px;
+  padding-top: 150px;
+}
+  /* section 2 */
+span{
+  font-size: 1em;
+}
+/* section 3 */
+.section-3 h1{
+  font-size: 2em;
+}
+.section-3 p{
+  font-size: 1em;
+  margin-top: 20px;
+}
+.section-3 button {
+  margin-left: 30px;
+  margin-top: 20px;
+}
+/* section 4 */
+.section-4{
+  display: inline;
+}
+.section-4 h1{
+  font-size: 2em;
+  width: 100%;
+  padding: 20px;
+ background:  linear-gradient( to right, rgba(0, 0, 255, 0.338),rgba(0, 128, 0, 0.486),rgba(0, 255, 255, 0.511))
+}
+.section-4 p{
+  font-size: 1em;
+  width: 100%;
+  padding: 20px;
+  background:linear-gradient( to right, rgba(0, 0, 255, 0.338),rgba(0, 128, 0, 0.486),rgba(0, 255, 255, 0.511))
+}
+.section-4 button {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.section-5 main{
+  display: inline;
+}
+.section-5 main img{
+  width: 100%;
+  height: 100%;
+}
+.section-5 main h2{
+  font-size: 2.5em;
+}
+.section-5 p{
+  width: 100%;
+}
+
+.section-5 main button{
+  margin-bottom: 20px;
+}
+
+/* section 8 */
+.row{
+  display: inline;
+}
+.section-6 button{
+  margin-left: 20px;
+}
+.container{
+  height: 800px;
+}
+.section-8{
+  height: 950px;
+}
+/* section 9 */
+.section-9{
+  height: 100%;
+}
+.section-9 p{
+  margin-top: 20px;
+}
+.section-9 button{
+  margin-left: -14px;
+}
+.footer-links{
+  display: inline;
+}
+.list{
+  display: inline;
+}
+  }
